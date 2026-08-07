@@ -3,13 +3,17 @@
   "env": "dev",
   "host": "https://poc-minerva.cloud.jedox.com/",
   "name": "cm-test-new",
-  "created": true,
-  "ms": 49,
-  "when": "2026-08-07T03:33:04Z",
+  "ms": 50,
+  "when": "2026-08-07T03:46:27Z",
   "components": {
     "cm-test-new.connections.New CSV connection": {
       "hash": "sha256:4ba72295a63f4db1c17b8fecd1bdcc5d8fa583b09bac332d2eb7b445a6ac636e",
       "modified": 1786073588315,
+      "modifiedBy": "chris"
+    },
+    "cm-test-new.connections.New CSV connection (2)": {
+      "hash": "sha256:0c6a3bbe98a97214d232cc68b224e82ad4f2e7f2469e963f33da84d56d61e9aa",
+      "modified": 1786074391066,
       "modifiedBy": "chris"
     },
     "cm-test-new.jobs.New Groovy job": {
