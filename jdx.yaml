@@ -1,0 +1,17 @@
+# jdx.yaml — committed. Hosts and names only.
+# Nothing secret is ever in the repo: passwords live in the OS keychain
+# under jdx:<workspace>:<env>, and CI credentials in GitHub Secrets.
+
+workspace:
+  name: "new coy"
+  code: TE1
+  system: jedox
+  colour: "#0d9488"
+  repo: chrismentor-lang/chris-test-alm-2
+
+environments:
+  - name: dev
+    role: dev
+    neverPromote: true
+    host: https://poc-minerva.cloud.jedox.com/
+    user: Chris
