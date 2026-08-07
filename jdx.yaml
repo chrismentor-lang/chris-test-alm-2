@@ -3,7 +3,7 @@
 # under jdx:<workspace>:<env>, and CI credentials in GitHub Secrets.
 
 workspace:
-  name: "new coy"
+  name: "Tester 1"
   code: TE1
   system: jedox
   colour: "#0d9488"
