@@ -17,6 +17,5 @@ environments:
     user: admin
   - name: dev
     role: dev
-    neverPromote: true
     host: https://poc-minerva.cloud.jedox.com/
     user: Chris
