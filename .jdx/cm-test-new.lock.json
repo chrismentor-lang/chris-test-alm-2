@@ -1,5 +1,10 @@
 {
   "components": {
+    "cm-test-new.connections.New CSV Connection (5)": {
+      "hash": "sha256:f2c220ba599a42353effc30f0ef230cc620b2ce338aee6f7d679ee65d0e64f32",
+      "modified": 1786078739236,
+      "modifiedBy": "admin"
+    },
     "cm-test-new.connections.New CSV connection": {
       "hash": "sha256:4ba72295a63f4db1c17b8fecd1bdcc5d8fa583b09bac332d2eb7b445a6ac636e",
       "modified": 1786072291831,
@@ -37,7 +42,7 @@
     }
   },
   "hash": "sha256:86b26049fa5cf8a2d6ad781440543b75eaad64bd8b0eabe7032242ed6f7a5fd0",
-  "modified": 1786076936671,
+  "modified": 1786078739236,
   "modifiedBy": "admin",
   "project": "cm-test-new",
   "version": "26.1"
