@@ -10,6 +10,11 @@
       "modified": 1786073714800,
       "modifiedBy": "admin"
     },
+    "cm-test-new.connections.New CSV connection (3)": {
+      "hash": "sha256:89e268c06d3595ee7e7e2c68bb6c25c5b338878036c5133448a5799f9d232c28",
+      "modified": 1786076629715,
+      "modifiedBy": "admin"
+    },
     "cm-test-new.jobs.New Groovy job": {
       "hash": "sha256:8b29dc043945a7cff54b20dc594ea4cbb0cada6e17db9eb67496cffbc0d32f5c",
       "modified": 1786074516861,
@@ -27,7 +32,7 @@
     }
   },
   "hash": "sha256:86b26049fa5cf8a2d6ad781440543b75eaad64bd8b0eabe7032242ed6f7a5fd0",
-  "modified": 1786074541201,
+  "modified": 1786076629715,
   "modifiedBy": "admin",
   "project": "cm-test-new",
   "version": "26.1"
